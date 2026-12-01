@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Efeito Marangoni — Experimento 5: Tensão superficial</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="deck-viewport" aria-label="Apresentação Efeito Marangoni">
+    <div id="sr-status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);"></div>
+
+    <div class="deck-stage" id="deck-stage">
+
+      <!-- ==================== SLIDE 1: CAPA ==================== -->
+      <section class="slide bg-slide1" data-slide="1" aria-label="Slide 1: Capa">
+        <h1 class="t-title" style="left:102.26px; --by:377.77; font-size:98.93px;">EFEITO MARANGONI</h1>
+        <p class="t-body" style="left:514.92px; --by:458.34; font-size:31.99px;">Experimento 5: Tensão superficial</p>
+
+        <p class="t-body" style="left:139.77px; --by:538.49; font-size:25.73px;">Autores:</p>
+        <p class="t-body" style="left:139.77px; --by:574.49; font-size:25.73px;">Isadora Gomes França - RA:307616 </p>
+        <p class="t-body" style="left:139.77px; --by:610.49; font-size:25.73px;">Tiago Costa Conceição - RA: 213902</p>
+        <p class="t-body" style="left:139.77px; --by:646.49; font-size:25.73px;">Luiza Bedin Vasconcelos - RA: 307691</p>
+        <p class="t-body" style="left:139.77px; --by:682.49; font-size:25.73px;">Pedro Hollanda - RA: 307766</p>
+
+        <img class="logo-ifgw" src="assets/img/logo_ifgw.png" alt="Logo IFGW">
+        <img class="logo-unicamp" src="assets/img/logo_unicamp.png" alt="Logo UNICAMP">
+      </section>
+
+      <!-- ==================== SLIDE 2: OBJETIVOS ==================== -->
+      <section class="slide bg-standard" data-slide="2" aria-label="Slide 2: Objetivos">
+        <h2 class="t-title" style="left:434.38px; --by:174.30; font-size:78.76px;">OBJETIVOS</h2>
+
+        <span class="bullet-hollow" style="left:317.36px; top:263.77px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:344.10px; --by:280.27; font-size:34.99px;">Estudar o efeito provocado em um barco de impressão 3D ao</p>
+        <p class="t-body" style="left:344.10px; --by:329.02; font-size:34.99px;">pingar uma solução de detergente em um furo no casco (Efeito</p>
+        <p class="t-body" style="left:344.10px; --by:377.77; font-size:34.99px;">Marangoni)</p>
+
+        <span class="bullet-hollow" style="left:317.36px; top:458.77px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:344.10px; --by:475.27; font-size:34.99px;">Medir a posição, velocidade, velocidade média e acelerações,</p>
+        <p class="t-body" style="left:344.10px; --by:524.02; font-size:34.99px;">proporcionalmente à mudança de concentração do detergente.</p>
+
+        <span class="bullet-hollow" style="left:317.36px; top:605.02px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:344.10px; --by:621.52; font-size:34.99px;">Concluir como a geometria do barco e a mudança de</p>
+        <p class="t-body" style="left:344.10px; --by:670.27; font-size:34.99px;">concentração afetam essas variaveis.</p>
+      </section>
+
+      <!-- ==================== SLIDE 3: CONDIÇÕES E VARIÁVEIS ==================== -->
+      <section class="slide bg-standard" data-slide="3" aria-label="Slide 3: Condições e Variáveis">
+        <h2 class="t-title" style="left:179.17px; --by:224.17; font-size:78.76px;">CONDIÇÕES E VARIÁVEIS</h2>
+
+        <div class="s3-badge" style="top:284.84px;">1</div>
+        <div class="s3-box" style="top:283.69px;"></div>
+        <p class="t-body" style="left:430.65px; --by:349.03; font-size:30px;">Bandeja: 44x38x7,7cm.</p>
+        <p class="t-body" style="left:430.65px; --by:394.03; font-size:30px;">Agua: 1,5L (a cada medição troca-se a água).</p>
+
+        <div class="s3-badge" style="top:476.55px;">2</div>
+        <div class="s3-box" style="top:475.41px;"></div>
+        <p class="t-body" style="left:430.65px; --by:545.18; font-size:30px;">Independentes: Concentração, 9 diluições e tamanho do barco.</p>
+        <p class="t-body" style="left:430.65px; --by:590.18; font-size:30px;">Dependentes: função posição, velocidade no Tracker e aceleração.</p>
+
+        <p class="t-body" style="left:245.77px; --by:695.70; font-size:30px;">Nesse experimento: variamos a massa do barco (2,2g e 5,2g) e</p>
+        <p class="t-body" style="left:245.77px; --by:737.70; font-size:30px;">concentração de surfactante (detergente)</p>
+      </section>
+
+      <!-- ==================== SLIDE 4: INTRODUÇÃO (IMAGENS ANIMADAS) ==================== -->
+      <section class="slide bg-slide4" data-slide="4" aria-label="Slide 4: Introdução — O que é o efeito marangoni">
+        <h2 class="t-title" style="left:411.15px; --by:207.42; font-size:78.76px;">INTRODUÇÃO</h2>
+        <p class="t-body" style="left:557.81px; --by:248.83; font-size:30px;">O que é o efeito marangoni</p>
+
+        <span class="bullet-solid" style="left:91.27px; top:312.58px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:115.27px; --by:326.83; font-size:30px;">Diferença de tensão superficial entre</p>
+        <p class="t-body" style="left:115.27px; --by:368.83; font-size:30px;">regiões da superfície.</p>
+
+        <span class="bullet-solid" style="left:91.27px; top:438.58px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:115.27px; --by:452.83; font-size:30px;">Surfactante + água diminui a tensão</p>
+        <p class="t-body" style="left:115.27px; --by:494.83; font-size:30px;">superficial (gama)  atrás do barco</p>
+        <p class="t-body" style="left:115.27px; --by:536.83; font-size:30px;">enquanto o resto permanece o mesmo.</p>
+
+        <p class="t-body" style="left:64.27px; --by:620.83; font-size:30px;">CONSEQUÊNCIA: Força resultante para</p>
+        <p class="t-body" style="left:64.27px; --by:662.83; font-size:30px;">frente.</p>
+
+        <!-- Animated Diagram 1: Molecular Surface Tension -->
+        <div class="marangoni-canvas-wrap s4-surface-wrap" data-hint="Clique para pulsar" title="Clique para enviar onda capilar na superfície">
+          <canvas id="canvas-s4-surface" role="img" aria-label="Animação das forças coesivas na superfície líquida e no interior do líquido"></canvas>
+        </div>
+
+        <!-- Animated Diagram 2: Top-view 3D Boat & Marangoni Soap Wake -->
+        <div class="marangoni-canvas-wrap s4-boat-wrap" data-hint="Clique para pingar gota" title="Clique para soltar nova gota de detergente">
+          <canvas id="canvas-s4-boat" role="img" aria-label="Animação em vista superior do casco 3D sendo impulsionado pelo efeito Marangoni"></canvas>
+        </div>
+      </section>
+
+      <!-- ==================== SLIDE 5: MODELO FÍSICO (ANIMADO E MINIMALISTA) ==================== -->
+      <section class="slide bg-standard" data-slide="5" aria-label="Slide 5: Modelo Físico">
+        <h2 class="t-title" style="left:328.53px; --by:234.55; font-size:78.76px;">MODELO FÍSICO</h2>
+
+        <!-- Animated Diagram 3: Side-view Transient Shear Layer (WITHOUT "Barco (m)" text) -->
+        <div class="marangoni-canvas-wrap s5-model-wrap" data-hint="Clique para reiniciar t = 0" title="Clique para reiniciar a evolução transiente da camada de cisalhamento">
+          <canvas id="canvas-s5-model" role="img" aria-label="Animação do corte lateral do escoamento transiente sob o casco sem texto sobre o barco"></canvas>
+        </div>
+      </section>
+
+      <!-- ==================== SLIDE 6: PRÁTICA ==================== -->
+      <section class="slide bg-slide6" data-slide="6" aria-label="Slide 6: Prática">
+        <h2 class="t-title" style="left:517.78px; --by:192.05; font-size:78.76px;">PRÁTICA</h2>
+
+        <img class="s6-photos" src="assets/img/fotos_barcos.png" alt="Fotos dos barcos médio e grande impressos em 3D">
+
+        <span class="bullet-solid" style="left:254.96px; top:535.50px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:278.96px; --by:549.75; font-size:30px;">Mede-se as dimensões de cada barco, nesse experimento fizemos com os dois, um</p>
+        <p class="t-body" style="left:278.96px; --by:591.75; font-size:30px;">com 40,0 ± 0,1mm (barco a) e  62,6 ± 0,1mm (barco b) de comprimento.</p>
+
+        <span class="bullet-solid" style="left:254.96px; top:661.50px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:278.96px; --by:675.75; font-size:30px;">Foi decidido estudar a variação de concentração de detergente fornecido pelo</p>
+        <p class="t-body" style="left:278.96px; --by:717.75; font-size:30px;">laboratório, começando com Vd = 1ml e adicionando 50ml de água. Fornecendo,</p>
+        <p class="t-body" style="left:278.96px; --by:759.75; font-size:30px;">assim, a concentração de detergente.</p>
+      </section>
+
+      <!-- ==================== SLIDE 7: INTERPRETAÇÃO TRACKER (1) ==================== -->
+      <section class="slide bg-slide7" data-slide="7" aria-label="Slide 7: Interpretação Tracker">
+        <h2 class="t-title" style="left:373.06px; --by:164.73; font-size:78.76px;">INTERPRETAÇÃO</h2>
+        <h2 class="t-title" style="left:532.28px; --by:274.59; font-size:78.76px;">TRACKER</h2>
+
+        <p class="t-body" style="left:236.38px; --by:350.53; font-size:30px;">Foi-se gravado vídeos para cada variação de concentração e, através do software tracker,</p>
+        <p class="t-body" style="left:236.38px; --by:392.53; font-size:30px;">foi-se interpretado e analisado os objetivos, utilizando gráficos gerados com esses dados,</p>
+        <p class="t-body" style="left:236.38px; --by:434.53; font-size:30px;">Passo a passo:</p>
+
+        <span class="bullet-solid" style="left:237.15px; top:496.50px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:510.75; font-size:30px;">Importação do vídeo experimental no Tracker;</p>
+
+        <span class="bullet-solid" style="left:237.15px; top:538.50px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:552.75; font-size:30px;">Calibração espacial e definição dos eixos coordenados;</p>
+
+        <span class="bullet-solid" style="left:237.15px; top:580.50px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:594.75; font-size:30px;">Rastreamento do movimento quadro a quadro;</p>
+
+        <span class="bullet-solid" style="left:237.15px; top:622.50px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:636.75; font-size:30px;">Obtenção de dados de posição em função do tempo;</p>
+
+        <span class="bullet-solid" style="left:237.15px; top:664.50px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:678.75; font-size:30px;">Análise dos gráficos de deslocamento e velocidade.</p>
+      </section>
+
+      <!-- ==================== SLIDE 8: INTERPRETAÇÃO TRACKER (2) ==================== -->
+      <section class="slide bg-slide7" data-slide="8" aria-label="Slide 8: Interpretação Tracker — Fórmulas">
+        <h2 class="t-title" style="left:373.06px; --by:164.73; font-size:78.76px;">INTERPRETAÇÃO</h2>
+        <h2 class="t-title" style="left:532.28px; --by:274.59; font-size:78.76px;">TRACKER</h2>
+
+        <p class="t-body" style="left:221.62px; --by:362.62; font-size:30px;">Os gráficos foram gerados pensando em cada um dos dados para analisar a diferença</p>
+        <p class="t-body" style="left:221.62px; --by:404.62; font-size:30px;">principalmente da posição e velocidade instantânea.</p>
+        <p class="t-body" style="left:221.62px; --by:446.62; font-size:30px;">O software usa as seguintes formulas:</p>
+
+        <img class="s8-eq s8-eq1" src="assets/img/eq1.png" alt="x(t) = a_0 + a_1 t + a_2 t^2">
+        <img class="s8-eq s8-eq2" src="assets/img/eq2.png" alt="v_x(t_i) = (x(t_{i+1}) - x(t_{i-1})) / (2 Delta t)">
+        <img class="s8-eq s8-eq3" src="assets/img/eq3.png" alt="u_{v_x} = sigma_{x,marc} / (sqrt(2) Delta t) aproximadamente 1 x 10^-2 m/s">
+
+        <p class="t-body" style="left:181.27px; --by:697.69; font-size:30px;">Foram consideradas todas as incertezas de propagação: altura do celular e incerteza por</p>
+        <p class="t-body" style="left:181.27px; --by:739.69; font-size:30px;">quadro.</p>
+      </section>
+
+      <!-- ==================== SLIDE 9: RESULTADOS E ANALISE — BARCO A ==================== -->
+      <section class="slide bg-standard" data-slide="9" aria-label="Slide 9: Resultados e Análise — Barco a (2,2g)">
+        <h2 class="t-title" style="left:349.17px; --by:142.06; font-size:78.76px;">RESULTADOS E</h2>
+        <h2 class="t-title" style="left:515.19px; --by:251.92; font-size:78.76px;">ANALISE</h2>
+        <p class="t-body" style="left:210.15px; --by:288.42; font-size:30px;">Barco a (2,2g)</p>
+
+        <div class="graph-card s9-left">
+          <img src="assets/img/xt_barco_medio.png" alt="Gráfico de deslocamento em função do tempo — Barco médio">
+        </div>
+        <div class="graph-card s9-right">
+          <img src="assets/img/vt_barco_medio.png" alt="Gráfico de velocidade em função do tempo — Barco médio">
+        </div>
+      </section>
+
+      <!-- ==================== SLIDE 10: RESULTADOS E ANALISE — BARCO B ==================== -->
+      <section class="slide bg-standard" data-slide="10" aria-label="Slide 10: Resultados e Análise — Barco b (5,2g)">
+        <h2 class="t-title" style="left:349.17px; --by:142.06; font-size:78.76px;">RESULTADOS E</h2>
+        <h2 class="t-title" style="left:515.19px; --by:251.92; font-size:78.76px;">ANALISE</h2>
+        <p class="t-body" style="left:210.15px; --by:288.42; font-size:30px;">Barco b (5,2g)</p>
+
+        <div class="graph-card s10-left">
+          <img src="assets/img/xt_barco_grande.png" alt="Gráfico de deslocamento em função do tempo — Barco grande">
+        </div>
+        <div class="graph-card s10-right">
+          <img src="assets/img/vt_barco_grande.png" alt="Gráfico de velocidade em função do tempo — Barco grande">
+        </div>
+      </section>
+
+      <!-- ==================== SLIDE 11: DISCUSSÃO — GRÁFICOS ==================== -->
+      <section class="slide bg-standard" data-slide="11" aria-label="Slide 11: Discussão — Comparação da diluição">
+        <h2 class="t-title" style="left:431.51px; --by:207.42; font-size:78.76px;">DISCUSSÃO</h2>
+        <p class="t-body" style="left:222.15px; --by:300.42; font-size:30px;">Comparação da diluição</p>
+
+        <div class="graph-card s11-left">
+          <img src="assets/img/vmed_diluicao_linear.png" alt="Velocidade média em função do volume de água na diluição">
+        </div>
+        <div class="graph-card s11-right">
+          <img src="assets/img/vmed_concentracao_loglog.png" alt="Velocidade média em função da concentração em escala log-log">
+        </div>
+
+        <p class="t-body" style="left:185.19px; --by:720.75; font-size:30px;">O barco grande atingiu aproximadamente o dobro da velocidade do médio.</p>
+      </section>
+
+      <!-- ==================== SLIDE 12: DISCUSSÃO — TEXTO ==================== -->
+      <section class="slide bg-standard" data-slide="12" aria-label="Slide 12: Discussão">
+        <h2 class="t-title" style="left:431.51px; --by:207.42; font-size:78.76px;">DISCUSSÃO</h2>
+
+        <span class="bullet-solid" style="left:237.15px; top:271.88px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:286.12; font-size:30px;">Concentração micelar crítica (CMC): Nas maiores concentrações, a interface atinge a</p>
+        <p class="t-body" style="left:261.15px; --by:328.12; font-size:30px;">saturação de surfactante, mantendo a diferença de tensão superficial praticamente</p>
+        <p class="t-body" style="left:261.15px; --by:370.12; font-size:30px;">constante (velocidade estabiliza em maiores concentrações).</p>
+
+        <span class="bullet-solid" style="left:237.15px; top:439.88px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:454.12; font-size:30px;">Efeito da diluição: Abaixo de aproximadamente 0,5%, a redução do detergente</p>
+        <p class="t-body" style="left:261.15px; --by:496.12; font-size:30px;">diminui a diferença de tensão superficial entre a popa e a proa, reduzindo a força</p>
+        <p class="t-body" style="left:261.15px; --by:538.12; font-size:30px;">propulsiva de Marangoni (velocidade diminui com a diluição).</p>
+
+        <span class="bullet-solid" style="left:237.15px; top:607.88px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:622.12; font-size:30px;">Comparação entre os barcos: O barco grande atingiu velocidades aproximadamente</p>
+        <p class="t-body" style="left:261.15px; --by:664.12; font-size:30px;">duas vezes maiores que o médio, mesmo possuindo maior massa. Isso é associado à</p>
+        <p class="t-body" style="left:261.15px; --by:706.12; font-size:30px;">maior largura do canal traseiro, que aumenta a força propulsiva</p>
+      </section>
+
+      <!-- ==================== SLIDE 13: CONCLUSÃO ==================== -->
+      <section class="slide bg-standard" data-slide="13" aria-label="Slide 13: Conclusão">
+        <h2 class="t-title" style="left:397.20px; --by:207.42; font-size:78.76px;">CONCLUSÃO</h2>
+
+        <p class="t-body" style="left:210.15px; --by:288.12; font-size:30px;">O experimento demonstrou que o efeito Marangoni é capaz de gerar propulsão em</p>
+        <p class="t-body" style="left:210.15px; --by:330.12; font-size:30px;">pequenos barcos devido à diferença de tensão superficial entre a região traseira e a</p>
+        <p class="t-body" style="left:210.15px; --by:372.12; font-size:30px;">dianteira. Sua velocidade foi influenciada pelos seguintes parâmetros:</p>
+
+        <span class="bullet-solid" style="left:237.15px; top:441.87px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:456.12; font-size:30px;">Influencia da geometria;</p>
+
+        <span class="bullet-solid" style="left:237.15px; top:483.87px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:498.12; font-size:30px;">Concentração de surfactante (diluição);</p>
+
+        <span class="bullet-solid" style="left:237.15px; top:525.87px;" aria-hidden="true"></span>
+        <p class="t-body" style="left:261.15px; --by:540.12; font-size:30px;">Desvio experimentais*.</p>
+
+        <p class="t-body" style="left:210.15px; --by:624.12; font-size:30px;">*Resultados compatíveis com o modelo físico com alguns desvios sistemáticos</p>
+      </section>
+
+      <!-- ==================== SLIDE 14: OBRIGADO! ==================== -->
+      <section class="slide bg-standard" data-slide="14" aria-label="Slide 14: Obrigado!">
+        <h2 class="t-title" style="left:373.20px; --by:430.50; font-size:98.93px;">OBRIGADO!</h2>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Floating auto-hiding presenter controls -->
+  <nav class="hud-bar is-hidden" id="hud-bar" aria-label="Controles da apresentação">
+    <button class="hud-btn" id="btn-prev" type="button" title="Slide anterior (←)" aria-label="Slide anterior">&#8249;</button>
+    <span class="hud-counter" id="hud-counter">1 / 14</span>
+    <button class="hud-btn" id="btn-next" type="button" title="Próximo slide (→ ou Espaço)" aria-label="Próximo slide">&#8250;</button>
+    <span class="hud-sep" aria-hidden="true"></span>
+    <button class="hud-btn" id="btn-overview" type="button" title="Visão geral dos slides (G)" aria-label="Visão geral dos slides">&#9638;</button>
+    <button class="hud-btn" id="btn-fullscreen" type="button" title="Tela cheia (F)" aria-label="Alternar tela cheia">&#x26F6;</button>
+  </nav>
+
+  <!-- Overview modal (press G) -->
+  <dialog class="overview-dialog" id="overview-dialog" aria-label="Visão geral dos slides">
+    <div class="overview-header">
+      <h2>Visão geral — Efeito Marangoni (14 slides)</h2>
+      <button class="overview-close" id="overview-close" type="button">Fechar (Esc)</button>
+    </div>
+    <div class="overview-grid" id="overview-grid"></div>
+  </dialog>
+
+  <script src="assets/marangoni.js"></script>
+</body>
+</html>
